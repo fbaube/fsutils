@@ -191,7 +191,7 @@ func NewMemFileTree(aPath string, okayFilexts []string) (*MemFileTree, error) {
 		//  Shortcut if child of root
 		// ---------------------------
 		if !S.Contains(pC.RelFP(), FU.PathSep) {
-			pMFT.RootNode.AddKid(&pC.Nork)
+			pMFT.RootNode.Nork.Links.AddKid(pC.Nork.Links)
 			continue
 		}
 		// --------------------------
@@ -219,7 +219,7 @@ func NewMemFileTree(aPath string, okayFilexts []string) (*MemFileTree, error) {
 			panic(itsDir + " != " + par.AbsFP())
 		}
 		*/
-		pPar.AddKid(&pC.Nork)
+		pPar.Nork.Links.AddKid(pC.Nork.Links)
 	}
 	// TODO: Look for entries that do not have a parent assigned !
 	
