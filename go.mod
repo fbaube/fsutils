@@ -3,9 +3,9 @@ module github.com/fbaube/fsutils
 go 1.27.3
 
 require (
-	github.com/fbaube/fileutils v0.0.0-20261114131124-766441edbf44
+	github.com/fbaube/fileutils v0.0.0-20261115093126-97e8e9402ef0
 	github.com/fbaube/mlog v0.0.0-20260906153105-a92fb895decf
-	github.com/fbaube/nork v0.0.0-20261114115151-ff52fa28ae4b
+	github.com/fbaube/nork v0.0.0-20261115213645-8635798c05a2
 )
 
 require (
@@ -16,7 +16,7 @@ require (
 	github.com/fbaube/logutils v0.0.0-20250316184850-0569e5bc6b6d // indirect
 	github.com/fbaube/miscutils v0.0.0-20260906153813-4168fd33744f // indirect
 	github.com/fbaube/stringutils v0.0.0-20261104124143-eebd30447f9d // indirect
-	github.com/fbaube/treelinks v0.0.0-20261114220655-991f0892433c // indirect
+	github.com/fbaube/treelinks v0.0.0-20261116071046-69ca3c747a29 // indirect
 	github.com/fbaube/wasmutils v0.0.0-20251129222829-80044fd986ff // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect

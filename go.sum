@@ -18,6 +18,8 @@ github.com/fbaube/fileutils v0.0.0-20261113174227-f6eed5922451 h1:yHUbdcq10Vwc0e
 github.com/fbaube/fileutils v0.0.0-20261113174227-f6eed5922451/go.mod h1:4odv6RTURYQaJBX/K7o5dCa3w+aW9sKctKN+GDd9ePU=
 github.com/fbaube/fileutils v0.0.0-20261114131124-766441edbf44 h1:UNcwFkiYNDFvhm0qbN1Ca1q0HxDcBgnOpWpli3PLCzM=
 github.com/fbaube/fileutils v0.0.0-20261114131124-766441edbf44/go.mod h1:4odv6RTURYQaJBX/K7o5dCa3w+aW9sKctKN+GDd9ePU=
+github.com/fbaube/fileutils v0.0.0-20261115093126-97e8e9402ef0 h1:C5iqle9YFK51oTl3hUh7nbbcDnpxecIIiRcsoYQMLdQ=
+github.com/fbaube/fileutils v0.0.0-20261115093126-97e8e9402ef0/go.mod h1:4odv6RTURYQaJBX/K7o5dCa3w+aW9sKctKN+GDd9ePU=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c h1:k6VDhhlL+FI8nrBAwQDoXyPEKN+MuOtSMaDJfzwnA7E=
 github.com/fbaube/humanbytes v0.0.0-20250119091546-d58fbfdd444c/go.mod h1:WUS3tn4t+FViNsl4VOqYiV51cJNIIeMjLI9fOfm+Ug8=
 github.com/fbaube/logutils v0.0.0-20250316184850-0569e5bc6b6d h1:hH8uBNU6Vasxh9Pf3bzNdA+JFAtckHavpQf+kpmvHC8=
@@ -40,6 +42,10 @@ github.com/fbaube/nork v0.0.0-20261114094401-6de2128de2d2 h1:rQ0FQ++u3YWd/XsBB8a
 github.com/fbaube/nork v0.0.0-20261114094401-6de2128de2d2/go.mod h1:eqB5ScXeppF9wqGZeQSsiYAvCWaOms17dEKO9XuZeJE=
 github.com/fbaube/nork v0.0.0-20261114115151-ff52fa28ae4b h1:2NYvtvYbC0FYg7Ub7zHCSQZPr2QJA6pgDaZyHlIMPho=
 github.com/fbaube/nork v0.0.0-20261114115151-ff52fa28ae4b/go.mod h1:eREFjSFQ4kp5z1hku1tXFVcu4zrDgzYnr4nVt17QMFY=
+github.com/fbaube/nork v0.0.0-20261115093034-1590ac68a032 h1:/JKpRfPe9Khsf9IrPTJ7AcePyQi1mTyIS/8NLDQhElI=
+github.com/fbaube/nork v0.0.0-20261115093034-1590ac68a032/go.mod h1:U/TOAFAgnyqps+HXAj21ZfS74ryRQXNHSMkUzFXA+pw=
+github.com/fbaube/nork v0.0.0-20261115213645-8635798c05a2 h1:3O5PjvAWR+5dQaMwFy2oQ3qA5PZlHjW5DIoJ55HKNdM=
+github.com/fbaube/nork v0.0.0-20261115213645-8635798c05a2/go.mod h1:/HY8QrHCrpQSaLDcnuMU1pkoBUVwdj6OFZ8tusR9IZg=
 github.com/fbaube/stringutils v0.0.0-20260511123541-ab996b555f8d h1:aVchLvgOjt7ZkT4xOyl0BwOOI298EORLsu1W9hYqRdY=
 github.com/fbaube/stringutils v0.0.0-20260511123541-ab996b555f8d/go.mod h1:prND58zPOTp1HSQ59bQl4w239JV0KNPYQZnNDRu5gjk=
 github.com/fbaube/stringutils v0.0.0-20261104124143-eebd30447f9d h1:G/uKZWTrHHSAQLEkbL86Zo7/07B9zx6yu/oBXPaltz0=
@@ -48,6 +54,10 @@ github.com/fbaube/treelinks v0.0.0-20261113173923-936ec9c5d6b4 h1:kKVunsW0G4AfRb
 github.com/fbaube/treelinks v0.0.0-20261113173923-936ec9c5d6b4/go.mod h1:rovh5+UtPO+WcznNDCr8h9DEb/5UxGZsv4/yJgTu3y8=
 github.com/fbaube/treelinks v0.0.0-20261114220655-991f0892433c h1:RLN4dJlLcN4+f7gJqp4SP6N2/5lw9tDKyqdToS+sl1o=
 github.com/fbaube/treelinks v0.0.0-20261114220655-991f0892433c/go.mod h1:rovh5+UtPO+WcznNDCr8h9DEb/5UxGZsv4/yJgTu3y8=
+github.com/fbaube/treelinks v0.0.0-20261115111047-447ffbc64214 h1:VM0yLLNBTPijaycQmbztcuoNsaZiucG1NVy8Nd6WsUQ=
+github.com/fbaube/treelinks v0.0.0-20261115111047-447ffbc64214/go.mod h1:rovh5+UtPO+WcznNDCr8h9DEb/5UxGZsv4/yJgTu3y8=
+github.com/fbaube/treelinks v0.0.0-20261116071046-69ca3c747a29 h1:Ky+KDAIP1ZK1YbLCr+TLOElgPmliDKdMQf9yaLLr8rI=
+github.com/fbaube/treelinks v0.0.0-20261116071046-69ca3c747a29/go.mod h1:rovh5+UtPO+WcznNDCr8h9DEb/5UxGZsv4/yJgTu3y8=
 github.com/fbaube/wasmutils v0.0.0-20251129222829-80044fd986ff h1:HzGot5LeI+ls9FEXSoGEKF8YnJ+ajVFvgysHI+zPoP0=
 github.com/fbaube/wasmutils v0.0.0-20251129222829-80044fd986ff/go.mod h1:0toxIvnxI8IGqg8bRnvbHiVCWlplqXAlrbGNrmCgtMA=
 github.com/mattn/go-colorable v0.1.14 h1:9A9LHSqF/7dyVVX6g0U9cwm9pG3kP9gSzcuIPHPsaIE=
